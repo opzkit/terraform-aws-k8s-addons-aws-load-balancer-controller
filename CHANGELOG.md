@@ -1,5 +1,13 @@
 # Changelog
 
+## [0.1.13](https://github.com/opzkit/terraform-aws-k8s-addons-aws-load-balancer-controller/compare/v0.1.12...v0.1.13) (2026-12-07)
+
+
+### Miscellaneous Chores
+
+* **deps:** update AWS Load Balancer Controller version to 3.7.1 ([#106](https://github.com/opzkit/terraform-aws-k8s-addons-aws-load-balancer-controller/issues/106)) ([a08d3e0](https://github.com/opzkit/terraform-aws-k8s-addons-aws-load-balancer-controller/commit/a08d3e01b2c02b84b4580e554a9aa89da5f44ada))
+* **deps:** update pre-commit hook antonbabenko/pre-commit-terraform to v1.109.6 ([#105](https://github.com/opzkit/terraform-aws-k8s-addons-aws-load-balancer-controller/issues/105)) ([0fd37cf](https://github.com/opzkit/terraform-aws-k8s-addons-aws-load-balancer-controller/commit/0fd37cf101f19bbe3c91b21b7973592d3c34c7eb))
+
 ## [0.1.12](https://github.com/opzkit/terraform-aws-k8s-addons-aws-load-balancer-controller/compare/v0.1.11...v0.1.12) (2026-11-25)
 
 
