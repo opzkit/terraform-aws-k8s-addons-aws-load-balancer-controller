@@ -1,5 +1,12 @@
 # Changelog
 
+## [0.1.14](https://github.com/opzkit/terraform-aws-k8s-addons-aws-load-balancer-controller/compare/v0.1.13...v0.1.14) (2026-12-10)
+
+
+### Miscellaneous Chores
+
+* **deps:** update dependency helm to v4.3.3 ([#108](https://github.com/opzkit/terraform-aws-k8s-addons-aws-load-balancer-controller/issues/108)) ([f98880c](https://github.com/opzkit/terraform-aws-k8s-addons-aws-load-balancer-controller/commit/f98880cdbe47f1cc44d0478b7e78da107b7a7080))
+
 ## [0.1.13](https://github.com/opzkit/terraform-aws-k8s-addons-aws-load-balancer-controller/compare/v0.1.12...v0.1.13) (2026-12-07)
 
 
