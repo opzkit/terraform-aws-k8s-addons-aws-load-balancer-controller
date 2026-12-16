@@ -1,5 +1,17 @@
 # Changelog
 
+## [0.1.14](https://github.com/opzkit/terraform-aws-k8s-addons-aws-load-balancer-controller/compare/v0.1.13...v0.1.14) (2026-12-16)
+
+
+### Miscellaneous Chores
+
+* **deps:** update AWS Load Balancer Controller version to 3.8.0 ([#114](https://github.com/opzkit/terraform-aws-k8s-addons-aws-load-balancer-controller/issues/114)) ([b1ed4a0](https://github.com/opzkit/terraform-aws-k8s-addons-aws-load-balancer-controller/commit/b1ed4a04e8fd70d3965d3f6980a24d9868edf3b2))
+* **deps:** update dependency helm to v4.3.3 ([#108](https://github.com/opzkit/terraform-aws-k8s-addons-aws-load-balancer-controller/issues/108)) ([f98880c](https://github.com/opzkit/terraform-aws-k8s-addons-aws-load-balancer-controller/commit/f98880cdbe47f1cc44d0478b7e78da107b7a7080))
+* **deps:** update googleapis/release-please-action digest to 668c1de ([#110](https://github.com/opzkit/terraform-aws-k8s-addons-aws-load-balancer-controller/issues/110)) ([c62585b](https://github.com/opzkit/terraform-aws-k8s-addons-aws-load-balancer-controller/commit/c62585b09403a398030b6111b42a5c297cd1b64e))
+* **deps:** update pre-commit hook antonbabenko/pre-commit-terraform to v1.110.0 ([#111](https://github.com/opzkit/terraform-aws-k8s-addons-aws-load-balancer-controller/issues/111)) ([0ef1260](https://github.com/opzkit/terraform-aws-k8s-addons-aws-load-balancer-controller/commit/0ef12604f01e464673bc3acc06f49426e5680f1c))
+* **deps:** update pre-commit hook renovatebot/pre-commit-hooks to v44.264.1 ([#112](https://github.com/opzkit/terraform-aws-k8s-addons-aws-load-balancer-controller/issues/112)) ([adbdb61](https://github.com/opzkit/terraform-aws-k8s-addons-aws-load-balancer-controller/commit/adbdb61b9c104d8bbe36ce8cb5b4f815c04153b5))
+* **deps:** update pre-commit hook renovatebot/pre-commit-hooks to v45 ([#113](https://github.com/opzkit/terraform-aws-k8s-addons-aws-load-balancer-controller/issues/113)) ([0125827](https://github.com/opzkit/terraform-aws-k8s-addons-aws-load-balancer-controller/commit/0125827e0d6205f378c49e1699b6bc1a50c30c43))
+
 ## [0.1.13](https://github.com/opzkit/terraform-aws-k8s-addons-aws-load-balancer-controller/compare/v0.1.12...v0.1.13) (2026-12-07)
 
 
