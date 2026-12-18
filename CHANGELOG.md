@@ -1,5 +1,12 @@
 # Changelog
 
+## [0.1.15](https://github.com/opzkit/terraform-aws-k8s-addons-aws-load-balancer-controller/compare/v0.1.14...v0.1.15) (2026-12-18)
+
+
+### Miscellaneous Chores
+
+* **deps:** update googleapis/release-please-action digest to 551209b ([#115](https://github.com/opzkit/terraform-aws-k8s-addons-aws-load-balancer-controller/issues/115)) ([502aa89](https://github.com/opzkit/terraform-aws-k8s-addons-aws-load-balancer-controller/commit/502aa89d1276ea3d574cba590f255b71584b2c0b))
+
 ## [0.1.14](https://github.com/opzkit/terraform-aws-k8s-addons-aws-load-balancer-controller/compare/v0.1.13...v0.1.14) (2026-12-16)
 
 
