@@ -1,5 +1,15 @@
 # Changelog
 
+## [0.1.15](https://github.com/opzkit/terraform-aws-k8s-addons-aws-load-balancer-controller/compare/v0.1.14...v0.1.15) (2026-12-21)
+
+
+### Miscellaneous Chores
+
+* **deps:** update actions/create-github-app-token digest to acaece7 ([#118](https://github.com/opzkit/terraform-aws-k8s-addons-aws-load-balancer-controller/issues/118)) ([b25be3a](https://github.com/opzkit/terraform-aws-k8s-addons-aws-load-balancer-controller/commit/b25be3a2caf05e9dfd9e1c7df1ba8af041f02156))
+* **deps:** update googleapis/release-please-action digest to 27f1e90 ([#119](https://github.com/opzkit/terraform-aws-k8s-addons-aws-load-balancer-controller/issues/119)) ([80e1de6](https://github.com/opzkit/terraform-aws-k8s-addons-aws-load-balancer-controller/commit/80e1de6264e4e087b88b64944d3f338616ca5cb5))
+* **deps:** update googleapis/release-please-action digest to 551209b ([#115](https://github.com/opzkit/terraform-aws-k8s-addons-aws-load-balancer-controller/issues/115)) ([502aa89](https://github.com/opzkit/terraform-aws-k8s-addons-aws-load-balancer-controller/commit/502aa89d1276ea3d574cba590f255b71584b2c0b))
+* **deps:** update pre-commit hook renovatebot/pre-commit-hooks to v45.41.0 ([#117](https://github.com/opzkit/terraform-aws-k8s-addons-aws-load-balancer-controller/issues/117)) ([c761536](https://github.com/opzkit/terraform-aws-k8s-addons-aws-load-balancer-controller/commit/c7615364ec26f0dea1ca4d86ad9875dc65cfe3a3))
+
 ## [0.1.14](https://github.com/opzkit/terraform-aws-k8s-addons-aws-load-balancer-controller/compare/v0.1.13...v0.1.14) (2026-12-16)
 
 
